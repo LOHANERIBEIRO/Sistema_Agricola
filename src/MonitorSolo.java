@@ -43,9 +43,9 @@ public class MonitorSolo {
             System.out.print("Área: " + s.getLocalizacao() + " | Umidade: " + s.getUmidade() + "% -> ");
             
             if (s.getUmidade() < 40.0) {
-                System.out.println("[⚠️ IRRIGAÇÃO NECESSÁRIA]");
+                System.out.println("[ IRRIGAÇÃO NECESSÁRIA]");
             } else {
-                System.out.println("[✅ SOLO ESTÁVEL]");
+                System.out.println("[ SOLO ESTÁVEL]");
             }
         }
 
